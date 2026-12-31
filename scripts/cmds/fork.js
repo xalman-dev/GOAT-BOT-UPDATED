@@ -2,7 +2,7 @@ const axios = require("axios");
 const fs = require("fs");
 const path = require("path");
 
-const REPO_OWNER = "maybe-nx-back";
+const REPO_OWNER = "xalman-dev";
 const REPO_NAME = "GOAT-BOT-UPDATED";
 const REPO_LINK = `https://github.com/${REPO_OWNER}/${REPO_NAME}`;
 const REPO_API = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}`;
