@@ -16,7 +16,7 @@
 
 <img src="https://img.shields.io/github/package-json/v/xalman-dev/GOAT-BOT-UPDATED?style=for-the-badge&label=BOT&color=FF2E93&labelColor=0D001A" alt="Bot Version"/>
 <img src="https://img.shields.io/badge/NODE.JS-22.x-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0D001A" alt="Node 22.x"/>
-<img src="https://img.shields.io/badge/ENGINE-fca--nx%20^7.7.0-7000FF?style=for-the-badge&logo=npm&logoColor=white&labelColor=0D001A" alt="fca-nx"/>
+<img src="https://img.shields.io/badge/ENGINE-fca--nx%20^9.0.0-7000FF?style=for-the-badge&logo=npm&logoColor=white&labelColor=0D001A" alt="fca-nx"/>
 <a href="https://github.com/xalman-dev/GOAT-BOT-UPDATED/blob/main/LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-00D9FF?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=0D001A" alt="MIT License"/></a>
 
 </div>
