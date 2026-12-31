@@ -88,7 +88,7 @@ GOAT-BOT-UPDATED is a modular Facebook Messenger bot built for performance, flex
 <br/><br/>
 
 <img src="https://img.shields.io/badge/ENGINE-fca--nx-7000FF?style=for-the-badge&logo=npm&logoColor=white&labelColor=0D001A" alt="Engine fca-nx"/>
-<img src="https://img.shields.io/badge/VERSION-%5E7.7.0-00D9FF?style=for-the-badge&logo=semanticrelease&logoColor=white&labelColor=0D001A" alt="fca-nx version"/>
+<img src="https://img.shields.io/badge/VERSION-%5E9.0.0-00D9FF?style=for-the-badge&logo=semanticrelease&logoColor=white&labelColor=0D001A" alt="fca-nx version"/>
 <img src="https://img.shields.io/badge/TEXT_EFFECTS-SUPPORTED-FF2E93?style=for-the-badge&labelColor=0D001A" alt="Text Effects"/>
 <img src="https://img.shields.io/badge/LISTENER-MQTT_REAL--TIME-9D4EDD?style=for-the-badge&logo=mqtt&logoColor=white&labelColor=0D001A" alt="MQTT"/>
 
