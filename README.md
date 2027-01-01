@@ -331,7 +331,7 @@ node index.js
 **4️⃣ Add more commands.** Get them from the [CMD Store](https://nx-cmdstore.vercel.app/creator/xalman) and place them in `scripts/cmds/`.
 
 > [!WARNING]
-> `account.txt` and `config.json` hold your login session and secrets. Never commit them to a public repository.
+> `account.txt` and `config.json` hold your login session and secrets. Never commit them to a public repository. This repository includes a `.gitignore` that excludes them (along with `node_modules/` and local databases) from future commits — note they remain tracked from earlier history, so remove them with `git rm --cached` if you fork this project for your own deployment.
 
 <details>
 <summary><b>🐳&nbsp; Run with Docker</b></summary>

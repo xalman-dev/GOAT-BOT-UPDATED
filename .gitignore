@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# Local databases
+database/*.sqlite
+database/*.sqlite3
+database/*.db
+
+# Local secrets — never commit these to a public repository.
+# NOTE: account.txt, account2.txt and config.json are already tracked in
+# this repository's history. Adding them here prevents future accidental
+# commits of local changes, but does not untrack existing files.
+account.txt
+account2.txt
+config.json
+
+# Environment files
+.env
+.env.local
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
